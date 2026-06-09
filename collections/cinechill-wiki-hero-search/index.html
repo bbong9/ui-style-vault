@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineChill Wiki Hero + Search</title>
+  <link rel="icon" type="image/png" href="./assets/icons/cinechill-logo.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-shell">
+      <a class="brand" href="./">
+        <span class="brand-mark"><img src="./assets/icons/cinechill-logo.png" alt="" width="28" height="28"></span>
+        <span>CineChill Wiki</span>
+      </a>
+      <div class="nav-right">
+        <button type="button" class="search-trigger" aria-label="Search" aria-keyshortcuts="/ control+k meta+k" data-search-open>
+          <span class="search-trigger-container">
+            <span class="search-symbol" aria-hidden="true"></span>
+            <span>Search</span>
+          </span>
+          <span class="search-keys"><kbd>⌘&nbsp;K</kbd></span>
+        </button>
+        <nav class="top-menu" aria-label="demo navigation">
+          <a class="active" href="./">首页</a>
+          <a href="./">快速开始</a>
+          <a href="./">页面教程</a>
+          <a href="./">排障</a>
+          <a href="./">更新日志</a>
+        </nav>
+        <button class="theme-switch" type="button" role="switch" aria-label="外观" aria-checked="false" data-theme-toggle>
+          <span class="switch-check"><span class="sun-icon"></span><span class="moon-icon"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="local-search" data-search-dialog hidden>
+    <button class="backdrop" type="button" aria-label="关闭搜索" data-search-close></button>
+    <div class="search-shell" role="dialog" aria-modal="true" aria-label="Search">
+      <label class="search-bar">
+        <span class="local-search-icon" aria-hidden="true"></span>
+        <input class="search-input" data-search-input type="search" placeholder="Search" autocomplete="off" spellcheck="false">
+        <span class="search-actions">
+          <button class="layout-button detailed-list" type="button" aria-label="切换搜索结果布局">
+            <span class="list-icon" aria-hidden="true"></span>
+          </button>
+          <button class="clear-button" type="button" aria-label="清空搜索" data-search-clear disabled>
+            <span class="delete-icon" aria-hidden="true"></span>
+          </button>
+        </span>
+      </label>
+      <div class="results" data-search-results hidden></div>
+      <div class="search-keyboard-shortcuts" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> to navigate</span>
+        <span><kbd>↵</kbd> to select</span>
+        <span><kbd>esc</kbd> to close</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="home-hero">
+      <div class="poster-wall-wrapper" aria-hidden="true">
+        <div class="poster-wall" data-poster-wall></div>
+      </div>
+      <div class="home-logo" aria-hidden="true">
+        <img src="./assets/icons/cinechill-logo.png" alt="" width="104" height="104">
+      </div>
+      <p class="eyebrow">CineChill 使用文档</p>
+      <h1>CineChill Wiki</h1>
+      <p class="lead">CineChill 是面向家庭影音库的自动化管理工具，聚合媒体整理、封面生成、资源转存、订阅发现、通知联动和系统运维能力，帮助你把影视资源从入库到展示都管理得更清晰。</p>
+      <div class="hero-actions">
+        <a class="primary" href="./"><span class="action-icon start-icon" aria-hidden="true"></span>立即开始</a>
+        <a href="./"><span class="action-icon docs-icon" aria-hidden="true"></span>功能概览</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="./demo.js"></script>
+</body>
+</html>
